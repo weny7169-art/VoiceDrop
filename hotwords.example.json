@@ -1,0 +1,15 @@
+{
+  "exact": {
+    "吉特哈布": "GitHub",
+    "克劳德": "Claude",
+    "杰米尼": "Gemini"
+  },
+  "regex": [],
+  "ai_vocab": [
+    "GitHub",
+    "VoiceDrop",
+    "Gemini",
+    "ChatGPT",
+    "Claude"
+  ]
+}

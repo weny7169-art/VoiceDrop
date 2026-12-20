@@ -1,0 +1,3 @@
+# Optional dependencies for offline local Text Mode (SenseVoice + Silero VAD)
+-r requirements.txt
+sherpa-onnx>=1.10.0

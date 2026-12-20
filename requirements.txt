@@ -1,0 +1,4 @@
+# Core dependencies (Audio Mode — zero ML models required)
+numpy>=1.26.0
+sounddevice>=0.4.6
+pillow>=10.0.0

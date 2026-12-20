@@ -1,0 +1,17 @@
+# Personal configs, API keys, local notes, and recordings
+config.json
+hotwords.json
+recordings/
+local_notes/
+error.log
+*.bak*
+
+# Python & build artifacts
+__pycache__/
+*.py[cod]
+venv/
+.venv/
+build/
+dist/
+.DS_Store
+Thumbs.db

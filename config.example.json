@@ -1,0 +1,44 @@
+{
+  "mode": "audio",
+  "model_dir": "",
+  "vad_model": "",
+  "ffmpeg_path": "",
+  "use_vad": true,
+  "normalize_audio": true,
+  "device": null,
+  "auto_copy": true,
+  "auto_paste": true,
+  "paste_method": "ctrl_v",
+  "append_mode": false,
+  "remove_fillers": true,
+  "paste_delay_ms": 60,
+  "trigger": {
+    "type": "mouse",
+    "button": 1
+  },
+  "hotkey": {
+    "mods": 0,
+    "vk": 120,
+    "text": "F9"
+  },
+  "orb_pos": null,
+  "swallow_side_button": true,
+  "ai_polish": {
+    "enabled": false,
+    "api_base": "http://127.0.0.1:11434/v1",
+    "api_key": "",
+    "model": "",
+    "timeout_sec": 6.0
+  },
+  "audio_mode": {
+    "format": "mp3",
+    "popup": "capsule",
+    "auto_copy_file": true,
+    "auto_paste_file": false,
+    "compress_long_silence": false,
+    "silence_min_sec": 1.2,
+    "silence_keep_sec": 0.35,
+    "max_files": 20,
+    "bitrate": "64k"
+  }
+}
